@@ -1,5 +1,5 @@
-/* THE RED INFERNO — LIODEN TERRITORY / DEN THEME
-   Replace YOUR-DIRECT-IMAGE-URL with the direct URL of the generated lion/lava wallpaper.
+/* THE RED INFERNO â€” LIODEN TERRITORY / DEN THEME
+   Replace https://halliru123-tech.github.io/red-inferno/a_dramatic_high_detail_fantasy_digital_painting_w.png with the direct URL of the generated lion/lava wallpaper.
    This is intended for the Territory Description stylesheet link, not the Cave Description text.
 */
 
@@ -24,7 +24,7 @@ html, body {
 body {
   background-image:
     linear-gradient(rgba(12, 1, 2, .22), rgba(12, 1, 2, .42)),
-    url("YOUR-DIRECT-IMAGE-URL") !important;
+    url("https://halliru123-tech.github.io/red-inferno/a_dramatic_high_detail_fantasy_digital_painting_w.png") !important;
   background-repeat: no-repeat !important;
   background-position: center center !important;
   background-size: cover !important;
